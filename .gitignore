@@ -1,0 +1,10 @@
+# Run output: may contain user names and group memberships
+logs/
+
+# Never commit credentials or real tenant data
+*.pfx
+*.cer
+*.key
+.env
+*secret*
+real-*.csv
