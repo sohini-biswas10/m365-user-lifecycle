@@ -1,0 +1,4 @@
+FirstName,LastName,UserPrincipalName,Department,JobTitle,UsageLocation,License,Groups,ManagerUPN
+Alex,Chen,alex.chen@contoso.onmicrosoft.com,Finance,Financial Analyst,CA,SPE_E5,Finance Team;All Staff,priya.shah@contoso.onmicrosoft.com
+Maya,Okafor,maya.okafor@contoso.onmicrosoft.com,Marketing,Marketing Coordinator,CA,SPE_E5,Marketing Team;All Staff,daniel.ross@contoso.onmicrosoft.com
+Sam,Rivera,sam.rivera@contoso.onmicrosoft.com,IT,Service Desk Analyst,CA,SPE_E5,IT Team;All Staff,priya.shah@contoso.onmicrosoft.com
